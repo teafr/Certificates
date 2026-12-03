@@ -1,5 +1,15 @@
 # Certificates
 
+### AWS
+![AWS Certified Cloud Practitioner](./AWS/AWS-Certified-Cloud-Practitioner.png)
+![AWS Certified Cloud Practitioner](./AWS/AWS-Cloud-Practitioner-Essentials.png)
+![AWS Certified Cloud Practitioner](./AWS/Domain1-AWS.png)
+![AWS Certified Cloud Practitioner](./AWS/Domain2-AWS.png)
+![AWS Certified Cloud Practitioner](./AWS/Domain3-AWS.png)
+![AWS Certified Cloud Practitioner](./AWS/Domain4-AWS.png)
+
+###
+
 ### JavaScript Cource
 ![JavaScript certificate](./Honcharova_Certificate%20JavaScript%20Course.png)
 
