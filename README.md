@@ -16,6 +16,7 @@
 ![AWS Domain 4](./AWS/Domain4-AWS.png)
 
 ## Anthropic Claude
+![Claude Code in Action](./Anthropic-Claude/ClaudeCertifiedCertificate.png)
 ![Claude Code in Action](./Anthropic-Claude/Claude-Code-in-Action.png)
 ![Claude 101](./Anthropic-Claude/Claude101.png)
 
